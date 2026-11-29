@@ -37,24 +37,10 @@ Lab5Prisma/
 │
 ├── README.md
 ├── requirements.txt
-│
-├── data/
-│   ├── raw/
-│   │   ├── scopus_results.csv
-│   │   └── wos_results.csv
-│   │
-│   └── processed/
-│       ├── combined_records.csv
-│       ├── duplicate_candidates.csv
-│       ├── duplicate_decisions_template.csv
-│       ├── final_dataset_for_screening.csv
-│       ├── confirmed_duplicates_log.csv
-│       ├── prisma_report.csv
-│       └── source_summary.csv
-│
-└── scripts/
-    ├── 01_merge_and_detect_duplicates.py
-    └── 02_apply_deduplication.py
+
+
+├── 01_merge_and_detect_duplicates.py
+└── 02_apply_deduplication.py
 ```
 
 The `data/raw/` directory contains the original bibliographic exports.
